@@ -6,16 +6,16 @@ Car Dekho's online used car market lists numerous used cars where sellers can cr
 
 # Project Description of the Car Dekho Analysis
 
-This project performs a Data Analysis (EDA) on the Car Dekho used car dataset, which contains the following attributes:
-Car_Name : Name/model of the car
-Year : Year of purchase
-Selling_Price : Price at which the car is being sold (target variable, in lakhs)
-Present_Price : Current ex-showroom price (in lakhs)
-Kms_Driven : Total kilometers driven
-Fuel_Type: Petrol / Diesel / CNG
-Seller_Type: Dealer / Individual
-Transmission: Manual / Automatic
-Owner :Number of previous owners
+# This project performs a Data Analysis (EDA) on the Car Dekho used car dataset, which contains the following attributes:
+1) Car_Name : Name/model of the car
+2) Year : Year of purchase
+3) Selling_Price : Price at which the car is being sold (target variable, in lakhs)
+4) Present_Price : Current ex-showroom price (in lakhs)
+5) Kms_Driven : Total kilometers driven
+6) Fuel_Type: Petrol / Diesel / CNG
+7) Seller_Type: Dealer / Individual
+8) Transmission: Manual / Automatic
+9) Owner :Number of previous owners
 
 
 # Project Objectives 
