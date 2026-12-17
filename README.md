@@ -70,13 +70,13 @@ Exploratory Data Analysis (EDA)is a vital phase in data analysis involving the e
 
 # Technologies Used In this Project
 
-Hardware Requirements
+# Hardware Requirements
 The hardware requirements for performing the Car Dekho Analysis are:
 RAM – 8.00 GB
 Operating System – Windows 11 
 Processor – Intel(R) Core(TM) i3-1115g4
 Processor speed – 3.00 GHz
-Software Requirements
+# Software Requirements
 The software requirements for performing the Car Dekho Analysis are:
 Programming Language – Python 
 Development Environment / IDE – Jupyter Notebook 
